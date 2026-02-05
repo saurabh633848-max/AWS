@@ -1,0 +1,9 @@
+terraform {
+  backend "s3" {
+    bucket  = "my-terraform-compass"      # your S3 bucket name
+    key     = "saurabh/terraform.tfstate" # path for state file in S3
+    region  = "ap-south-1"                # region name
+    encrypt = true
+    # no dynamodb_table here, we don't have DynamoDB
+  }
+}
